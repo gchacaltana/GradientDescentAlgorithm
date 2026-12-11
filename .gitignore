@@ -36,6 +36,17 @@ MANIFEST
 !.vscode/extensions.json
 *.code-workspace
 
+venv/
+.venv/
+.env/
+.env.local/
+.env.development.local/
+.env.test.local/
+.env.production.local/
+.env.development/
+.env.test/
+.env.production/
+
 ### VisualStudioCode Patch ###
 # Ignore all local history of files
 .history
